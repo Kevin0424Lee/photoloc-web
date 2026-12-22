@@ -1,0 +1,6 @@
+/* 약관·처리방침 공용. 앱 번들 없이도 열리는 정적 문서라 별도 스타일을 쓴다 */
+:root { color-scheme: light dark; }
+body { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; font: 15px/1.7 "Pretendard Variable", system-ui, sans-serif; background: Canvas; color: CanvasText; }
+h1 { font-size: 22px; } h2 { font-size: 16px; margin-top: 28px; }
+a { color: inherit; } nav a { display: inline-block; padding: 10px 14px 10px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; } th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #8885; padding: 8px 8px 8px 0; }
